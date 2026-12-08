@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name — Computer Science Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name, BSc Computer Science student at Xi'an Jiaotong-Liverpool University: distributed systems, networking and data engineering projects.">
+  <meta name="author" content="Your Name">
+  <meta property="og:title" content="Your Name — Computer Science Portfolio">
+  <meta property="og:description" content="Networking, distributed computing and data engineering projects.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">YN</span>
+      <span class="brand-text">Your&nbsp;Name</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#coursework">Coursework</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+      <span class="theme-icon" aria-hidden="true">◐</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">BSc Computer Science · Xi'an Jiaotong-Liverpool University</p>
+      <h1>Building reliable systems<br>from sockets to clusters.</h1>
+      <p class="lede">
+        I am a final-year computer science student working on distributed systems,
+        network protocols and large-scale data processing. This page collects the
+        projects I have shipped, including a TCP/UDP video streaming stack, a
+        Hadoop and Spark text-processing pipeline and an end-to-end Spark MLlib
+        machine-learning service.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">View projects</a>
+        <a class="button ghost" href="#contact">Get in touch</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>Streaming prototypes</dt><dd>2</dd></div>
+        <div><dt>Hadoop / Spark jobs</dt><dd>3</dd></div>
+        <div><dt>Modules at 70 %+</dt><dd>9</dd></div>
+      </dl>
+    </div>
+    <div class="hero-glow" aria-hidden="true"></div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap two-col">
+      <div>
+        <h2>About</h2>
+        <p>
+          I am interested in the layer where networking meets distributed
+          computing: how a protocol choice made in a hundred lines of socket code
+          decides whether a video plays smoothly, and how the same word-count
+          problem changes character when it moves from a single Python process to
+          a Spark cluster.
+        </p>
+        <p>
+          My coursework has covered socket programming, congestion behaviour,
+          MapReduce, Spark RDDs and MLlib pipelines. Outside the curriculum I
+          build small tools: packet-capture analysers, static site generators and
+          benchmarking harnesses.
+        </p>
+      </div>
+      <aside class="card">
+        <h3>At a glance</h3>
+        <ul class="facts">
+          <li><strong>Location</strong><span>Taicang, Jiangsu, China</span></li>
+          <li><strong>Languages</strong><span>Python, Java, SQL, JavaScript</span></li>
+          <li><strong>Focus</strong><span>Networks, distributed data, ML systems</span></li>
+          <li><strong>Currently</strong><span>Final-year dissertation on adaptive video transport</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <article class="skill"><h3>Networking</h3>
+          <p>TCP/UDP socket programming, MTU-aware framing, Wireshark dissection, latency and jitter analysis.</p>
+          <div class="meter" role="img" aria-label="Proficiency 90 percent"><span style="width:90%"></span></div>
+        </article>
+        <article class="skill"><h3>Distributed data</h3>
+          <p>Hadoop Streaming, MapReduce design, Spark RDD/DataFrame APIs, partitioning and shuffle tuning.</p>
+          <div class="meter" role="img" aria-label="Proficiency 85 percent"><span style="width:85%"></span></div>
+        </article>
+        <article class="skill"><h3>Machine learning</h3>
+          <p>Spark MLlib pipelines, feature engineering, cross-validated model selection and metric analysis.</p>
+          <div class="meter" role="img" aria-label="Proficiency 80 percent"><span style="width:80%"></span></div>
+        </article>
+        <article class="skill"><h3>Engineering</h3>
+          <p>Python, Java, Git, automated testing, reproducible experiment harnesses and technical writing.</p>
+          <div class="meter" role="img" aria-label="Proficiency 88 percent"><span style="width:88%"></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="wrap">
+      <h2>Selected projects</h2>
+      <div class="project-grid">
+        <article class="card project">
+          <p class="tag">CSI205TC · Networking</p>
+          <h3>TCP vs UDP video streaming</h3>
+          <p>A 640×360 MJPEG streaming stack with a custom 30-byte transport header, MTU-safe fragmentation, CRC-32 integrity checking and loss concealment. Benchmarked across delay, jitter and loss scenarios and validated against packet captures.</p>
+          <ul class="tags"><li>Python</li><li>sockets</li><li>Wireshark</li><li>pcap</li></ul>
+        </article>
+        <article class="card project">
+          <p class="tag">CSI205TC · Distributed computing</p>
+          <h3>Word count: MapReduce vs Spark</h3>
+          <p>The same mapper and reducer running as a Hadoop Streaming job and as a Spark RDD pipeline, measured on identical corpora from 1.5 MiB to 24 MiB to compare start-up cost, shuffle behaviour and scaling.</p>
+          <ul class="tags"><li>Hadoop</li><li>Spark</li><li>Python</li><li>benchmarking</li></ul>
+        </article>
+        <article class="card project">
+          <p class="tag">CSI205TC · Machine learning</p>
+          <h3>Income prediction with Spark MLlib</h3>
+          <p>An end-to-end MLlib pipeline — cleaning, string indexing, one-hot encoding, vector assembly, cross-validated model selection and evaluation with ROC-AUC, F1 and calibration analysis.</p>
+          <ul class="tags"><li>Spark MLlib</li><li>pipelines</li><li>evaluation</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="coursework" class="section alt">
+    <div class="wrap">
+      <h2>Coursework highlights</h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">2026</span>
+          <div><h3>CSI205TC Networking and Distributed Computing</h3>
+          <p>Five-part portfolio covering socket-level video transport, GitHub Pages deployment and network analysis, a hand-written MapReduce framework, Hadoop/Spark word count and a Spark MLlib workflow.</p></div>
+        </li>
+        <li>
+          <span class="when">2025</span>
+          <div><h3>Database systems</h3>
+          <p>Normalisation, indexing and query optimisation on PostgreSQL; built a 3NF schema and compared execution plans for analytical workloads.</p></div>
+        </li>
+        <li>
+          <span class="when">2024</span>
+          <div><h3>Operating systems</h3>
+          <p>Implemented a user-space scheduler and a simple file system in C, with stress tests for concurrency bugs.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Contact</h2>
+        <p>The fastest way to reach me is email. I am open to internships in
+          distributed systems, network engineering and data platforms.</p>
+        <a class="button primary" href="mailto:your.name@example.com">your.name@example.com</a>
+      </div>
+      <form class="card contact-form" id="contactForm" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <button class="button primary" type="submit">Send message</button>
+        <p class="form-note">This demo form validates input in the browser; nothing is transmitted.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Your Name. Built by hand, hosted on GitHub Pages.</p>
+    <p class="footer-links">
+      <a href="#top">Back to top</a>
+      <a href="https://github.com/" rel="noopener">GitHub</a>
+    </p>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
